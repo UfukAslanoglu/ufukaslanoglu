@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Merhaba, Ben Ufuk Aslanoğlu!
 
-<!--
-**UfukAslanoglu/ufukaslanoglu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👨‍💻 **Aspiring software developer passionate about building impactful solutions and continuous learning. 🚀**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ✨ Hakkımda
+- 🎓 Kendimi yazılım dünyasında geliştiren bir öğrenciyim.
+- 🚀 Yeni teknolojiler keşfetmek ve projeler üretmek için heyecanlıyım.
+- 📚 Sürekli öğrenme ve problem çözme odaklı bir yol izliyorum.
+
+### 🛠️ Teknolojiler & Araçlar
+![My Skills](https://skillicons.dev/icons?i=html,css,js,python,git,vscode,github)
+
+### 📱 Beni Takip Et
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ufukaslanoglu/)
+[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@ufukaslanoglu)
+linkedln: www.linkedin.com/in/ufuk-aslanoğlu-83171b298
+---
+*Gelişim sürecimi takip etmek için repolarıma göz atabilirsiniz!*
